@@ -1,0 +1,7 @@
+Over 3 years of practical, hands‑on Python development, working across backend systems, data processing, automation, and API‑driven applications. I’ve built and shipped two full FastAPI projects, implementing clean architecture, modular routing, authentication flows, background tasks, and robust error‑handling patterns. My work emphasizes clarity, maintainability, and production‑ready structure.
+
+I’m comfortable with modern LLM tooling, including LangChain, OpenAI APIs, embeddings, vector stores, and prompt‑driven workflows. I’ve integrated LLMs into real applications, designed chains, optimized prompts, and built small internal tools that automate research, content generation, and data extraction.
+
+I have experience collaborating in a Git‑based team environment, following structured branching strategies, code reviews, and clean commit practices. I’m fully self‑taught, driven by curiosity and consistency, and I’ve built a strong portfolio that reflects real shipped projects, not just tutorials.
+
+My focus is on building things from scratch, understanding systems deeply, and continuously improving my craft through documentation, iteration, and real‑world problem‑solving.
